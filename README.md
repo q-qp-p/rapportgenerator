@@ -6,9 +6,13 @@ A client-side report builder for writing and exporting professional security / p
 
 The app itself — the editor, the risk matrix, the PDF export — is a single HTML file, `rapportgenerator.html`, with no separate CSS/JS files and no build step. Three optional JSON files sitting next to it — `library.json` (the vulnerability template library), `report-defaults.json` (the report's default boilerplate text), and `settings.json` (firm-wide defaults) — extend it further — see [How it works](#how-it-works) and [Firm-wide settings](#firm-wide-settings) below — but the app runs and remains useful with just the HTML file on its own.
 
-Version: **1.0.0** (shown at the bottom of the sidebar's Settings; kept in `package.json`)
+Version: **1.0.1** (shown at the bottom of the sidebar's Settings; kept in `package.json`)
 
-## What's new in 1.0.0
+## What's new in 1.0.1
+
+- The app has its own icon, in the browser tab and on the home screen.
+
+### 1.0.0
 
 - The app now has a version number, shown in the sidebar and kept in one place (`package.json`).
 - Changing the interface language also switches the report to that language (a new report in the same template; it asks first).

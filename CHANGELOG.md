@@ -6,6 +6,8 @@ The project has no tagged releases yet; version numbering starts at 1.0.0 (2026-
 
 ## Unreleased
 
+## 1.0.1 - 2026-12-22
+
 - The app has its own icon, in the browser tab and on the home screen (`icons/`).
 
 ## 1.0.0 - 2026-11-12
