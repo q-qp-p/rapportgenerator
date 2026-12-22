@@ -8,6 +8,9 @@
          'unsafe-inline' scripts are still needed for the inline on* handlers (see ARCH-001). -->
     <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; font-src 'self' https://cdn.jsdelivr.net data:; img-src 'self' data: blob:; connect-src 'self' blob:; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
     <title>Professional Security Assessment Reporter</title>
+    <!-- icons/favicon.svg, embedded so that it also shows when only this HTML file was copied. -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MTIgNTEyIj4KICA8ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9InQiIHgxPSIwIiB5MT0iMCIgeDI9IjAiIHkyPSIxIj48c3RvcCBzdG9wLWNvbG9yPSIjMmU4MThhIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMTQ0MjQ3Ii8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+CiAgPHJlY3Qgd2lkdGg9IjUxMiIgaGVpZ2h0PSI1MTIiIHJ4PSIxMTUiIGZpbGw9InVybCgjdCkiLz4KICA8cGF0aCBkPSJNMCA2TDAgMEwyLjEgMEM0LjYgMCA0LjYgMy40IDIuMSAzLjRMMCAzLjRNMiAzLjRMNCA2IiB0cmFuc2Zvcm09InRyYW5zbGF0ZSgyNTYgMjU2KSBzY2FsZSg0Mi41MCkgdHJhbnNsYXRlKC0yLjAwIC0zLjAwKSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZjdmOWZiIiBzdHJva2Utd2lkdGg9IjAuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+Cjwvc3ZnPgo=">
+    <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
     <!-- PERF-008 / SEC-004: local copies first (works offline, no CDN at run time); if the vendor/
          folder isn't there (e.g. only this HTML file was copied), fall back to the same files on
          jsDelivr. The integrity hash is checked on both paths. See vendor/README.md. -->
